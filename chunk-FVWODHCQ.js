@@ -1,1 +1,0 @@
-import{a as o}from"./chunk-KTNEPGJV.js";import{a as e}from"./chunk-SVQYJ2PR.js";import{a as t}from"./chunk-SAMLSRHT.js";var i={active:t({text:o.active},e.settled),past:t({text:o.past},e.notCounted),future:t({text:o.future},e.waiting)};export{i as a};
