@@ -5,7 +5,7 @@
   "start_url": "./",
   "scope": "./",
   "display": "browser",
-  "background_color": "#e9e1fa",
+  "background_color": "#bde5ff",
   "icons": [
     {
       "src": "app-icon-192.png",

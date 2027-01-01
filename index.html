@@ -8,12 +8,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <!-- 一律使用淺色模式。寫 only 才能擋住瀏覽器的「自動深色模式」 -->
   <meta name="color-scheme" content="only light">
-  <!-- 瀏覽器分頁的圖示 -->
-  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 256x256">
+  <!-- 瀏覽器分頁的圖示；換圖時把 ?v= 的數字加 1，瀏覽器才不會一直顯示舊圖 -->
+  <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
   <!-- 加到手機桌面的圖示：iPhone、iPad 用 apple-touch-icon，Android 用 manifest；點開後仍在瀏覽器使用 -->
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="Ji's ET">
   <link rel="manifest" href="manifest.webmanifest">
+  <!-- 分享網址時的預覽圖（LINE、Facebook 等）；分享平台不認相對路徑，圖片要寫完整網址，正式網址改變時一起改 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ji's ET">
+  <meta property="og:url" content="https://creatoppinky65.github.io/jis-baby-et/">
+  <meta property="og:image" content="https://creatoppinky65.github.io/jis-baby-et/share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- 遮罩上次是開著的，就在畫面出來前先藏起網頁；不可以加 async／defer -->
   <script src="mask-init.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
