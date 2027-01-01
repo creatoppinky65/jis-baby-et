@@ -1,0 +1,1 @@
+import{Zc as e,_c as o}from"./chunk-SAMLSRHT.js";var t="notice",c={closed:[]};var i=o({source:"Notice Page",events:{"Notice Closed":e()}}),n=o({source:"Message",events:{Succeeded:e(),Failed:e()}});export{i as a,n as b,t as c,c as d};

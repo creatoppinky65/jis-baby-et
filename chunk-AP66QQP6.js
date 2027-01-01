@@ -1,0 +1,1 @@
+import{a as s,b as a}from"./chunk-SAMLSRHT.js";function f(o,e){let r=[...o].sort((t,i)=>i.from.localeCompare(t.from)),u=r.find(t=>t.from<=e);return r.map(t=>a(s({},t),{status:t===u?"active":t.from>e?"future":"past"}))}export{f as a};

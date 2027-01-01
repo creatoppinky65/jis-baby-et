@@ -1,0 +1,1 @@
+var o={expense:"720px",form:"480px",review:"640px",confirm:"420px",maxWidth:"95vw"},t=3,s=10,e={success:3e3,error:6e3},n="(max-width: 1023px)",x='"Microsoft JhengHei", "\u5FAE\u8EDF\u6B63\u9ED1\u9AD4", "PingFang TC", "Noto Sans TC", sans-serif',r="etExpandAll";export{o as a,t as b,s as c,e as d,n as e,x as f,r as g};

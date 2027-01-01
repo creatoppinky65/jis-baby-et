@@ -1,0 +1,1 @@
+import{e as o}from"./chunk-TBFWAW7E.js";import{Zc as t,_c as e}from"./chunk-SAMLSRHT.js";var r=e({source:"Month Page",events:{"Month Moved":t(),"Month Chosen":t()}});var a="month",M={year:o.getFullYear(),month:o.getMonth()};export{r as a,a as b,M as c};

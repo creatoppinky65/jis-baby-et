@@ -1,0 +1,1 @@
+import{a as t}from"./chunk-GJUWF4O7.js";import{a}from"./chunk-SVQYJ2PR.js";import{a as r}from"./chunk-SAMLSRHT.js";var o={cash:r({text:t.payCash},a.cash),card:r({text:t.payCard},a.card),partner:r({text:t.payPartner},a.partner)};export{o as a};
